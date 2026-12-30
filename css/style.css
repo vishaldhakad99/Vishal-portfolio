@@ -939,6 +939,258 @@ a:hover .arrow, button:hover .arrow {
   max-width: 58ch;
 }
 
+/* ---------------- CERTIFICATES SWIPE CAROUSEL ---------------- */
+.cb-link {
+  color: var(--ink-2);
+  transition: color 0.18s;
+}
+.cb-link:hover { color: var(--accent); }
+
+.cert-header-row {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.5rem 2rem;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+}
+
+.cert-sub {
+  color: var(--ink-2);
+  font-size: 0.96rem;
+  margin-top: 0.7rem;
+  max-width: 52ch;
+}
+
+.cert-controls {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+}
+
+.cert-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.42rem;
+}
+
+.cert-filter {
+  padding: 0.42rem 0.85rem;
+  border-radius: 999px;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.06em;
+  color: var(--ink-3);
+  border: 1px solid var(--line);
+  background: transparent;
+  transition: color 0.18s, border-color 0.18s, background 0.18s;
+}
+
+.cert-filter:hover {
+  color: var(--ink);
+  border-color: rgba(242, 239, 233, 0.3);
+}
+
+.cert-filter.active {
+  color: #080808;
+  background: var(--bone);
+  border-color: var(--bone);
+  font-weight: 500;
+}
+
+.cert-arrows {
+  display: inline-flex;
+  gap: 0.4rem;
+}
+
+.cert-arrow-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  background: rgba(242, 239, 233, 0.04);
+  color: var(--ink);
+  font-size: 1.35rem;
+  line-height: 1;
+  display: grid;
+  place-items: center;
+  transition: border-color 0.18s, background 0.18s, color 0.18s;
+}
+
+.cert-arrow-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: rgba(242, 132, 82, 0.1);
+}
+
+.cert-track {
+  display: flex;
+  gap: 1.1rem;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.25rem 0 1.25rem;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(242, 239, 233, 0.22) transparent;
+}
+
+.cert-track::-webkit-scrollbar {
+  height: 5px;
+}
+
+.cert-track::-webkit-scrollbar-track {
+  background: rgba(242, 239, 233, 0.05);
+  border-radius: 99px;
+}
+
+.cert-track::-webkit-scrollbar-thumb {
+  background: rgba(242, 239, 233, 0.24);
+  border-radius: 99px;
+}
+
+.cert-track::-webkit-scrollbar-thumb:hover {
+  background: var(--accent);
+}
+
+.cert-card {
+  flex: 0 0 264px;
+  scroll-snap-align: start;
+  display: flex;
+  flex-direction: column;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: #0c0b0a;
+  transition: border-color 0.22s var(--ease), transform 0.22s var(--ease);
+}
+
+.cert-card:hover {
+  border-color: rgba(242, 132, 82, 0.55);
+  transform: translateY(-3px);
+}
+
+.cert-thumb {
+  position: relative;
+  height: 148px;
+  overflow: hidden;
+  background: radial-gradient(circle at 30% 25%, rgba(242, 132, 82, 0.16), #121110 72%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.cert-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.92;
+  transition: transform 0.38s var(--ease);
+}
+
+.cert-thumb img.is-logo {
+  width: 72px;
+  height: 72px;
+  object-fit: contain;
+  border-radius: 12px;
+  background: #fff;
+  padding: 6px;
+}
+
+.cert-card:hover .cert-thumb img {
+  transform: scale(1.04);
+}
+
+.cert-thumb-fallback {
+  font-family: var(--font-serif);
+  font-size: 2rem;
+  color: var(--bone);
+  opacity: 0.78;
+}
+
+.cert-tag {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  padding: 0.22rem 0.56rem;
+  border-radius: 999px;
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  background: rgba(6, 6, 5, 0.86);
+  border: 1px solid rgba(242, 239, 233, 0.18);
+  color: var(--bone);
+}
+
+.cert-body {
+  padding: 0.95rem 1rem 1.05rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.28rem;
+  flex: 1;
+}
+
+.cert-org {
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.cert-title {
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: var(--ink);
+  line-height: 1.32;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.cert-foot {
+  margin-top: auto;
+  padding-top: 0.65rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  color: var(--ink-3);
+}
+
+.cert-card:hover .cert-foot span:last-child {
+  color: var(--bone);
+}
+
+.cert-swipe-hint {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 0.35rem;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  color: var(--ink-3);
+}
+
+.cert-swipe-hint a {
+  color: var(--bone);
+  border-bottom: 1px solid rgba(232, 220, 200, 0.28);
+  padding-bottom: 1px;
+}
+
+.cert-swipe-hint a:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
 /* ---------------- RESUME SECTION & MODAL ---------------- */
 .resume-layout {
   display: grid;
@@ -1390,6 +1642,10 @@ a:hover .arrow, button:hover .arrow {
   }
   .tl-item::before {
     left: -1.35rem;
+  }
+  .cert-card {
+    flex: 0 0 82vw;
+    max-width: 280px;
   }
 }
 

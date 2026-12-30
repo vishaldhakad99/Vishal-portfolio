@@ -404,12 +404,81 @@
     });
   }
 
+  /* ---------------- Unstop Certificates Horizontal Carousel ---------------- */
+  function renderCertificates(cat = 'all') {
+    const track = document.getElementById('cert-track');
+    const countEl = document.getElementById('cert-count');
+    if (!track || !D.unstop) return;
+
+    const list =
+      cat === 'all'
+        ? D.unstop.certificates
+        : D.unstop.certificates.filter((c) => c.cat === cat);
+
+    track.innerHTML = list
+      .map((c) => {
+        const isLogo = c.img && (c.img.includes('/150x150/') || c.img.includes('/partners'));
+        const abbr = c.org
+          .split(/\s+/)
+          .slice(0, 2)
+          .map((w) => w[0] || '')
+          .join('')
+          .toUpperCase();
+
+        const media = c.img
+          ? `<img src="${c.img}" alt="${c.title}" class="${isLogo ? 'is-logo' : ''}" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove();this.parentElement.insertAdjacentHTML('beforeend','<span class=\\'cert-thumb-fallback\\'>${abbr}</span>')" />`
+          : `<span class="cert-thumb-fallback">${abbr}</span>`;
+
+        return `
+        <a class="cert-card" href="${c.url}" target="_blank" rel="noopener noreferrer" aria-label="View certificate: ${c.title}">
+          <div class="cert-thumb">
+            ${media}
+            <span class="cert-tag">${c.tag}</span>
+          </div>
+          <div class="cert-body">
+            <span class="cert-org">${c.org}</span>
+            <strong class="cert-title">${c.title}</strong>
+            <div class="cert-foot">
+              <span>${c.date}</span>
+              <span>Verify ↗</span>
+            </div>
+          </div>
+        </a>`;
+      })
+      .join('');
+
+    track.scrollLeft = 0;
+    if (countEl) {
+      countEl.textContent = `${list.length} verified certificate${list.length === 1 ? '' : 's'} · Swipe sideways or use arrows`;
+    }
+  }
+
+  function initCertControls() {
+    const track = document.getElementById('cert-track');
+    document.querySelectorAll('#cert-filters .cert-filter').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('#cert-filters .cert-filter').forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        renderCertificates(btn.dataset.cat);
+      });
+    });
+
+    document.getElementById('cert-prev')?.addEventListener('click', () => {
+      track?.scrollBy({ left: -560, behavior: 'smooth' });
+    });
+    document.getElementById('cert-next')?.addEventListener('click', () => {
+      track?.scrollBy({ left: 560, behavior: 'smooth' });
+    });
+  }
+
   /* ---------------- Init ---------------- */
   function init() {
     renderProof();
     renderProjects();
     renderSkillsAccordion();
     renderTimeline();
+    renderCertificates('all');
+    initCertControls();
     initReveals();
     initScrollUI();
     initAnchors();

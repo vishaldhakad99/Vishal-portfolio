@@ -9,6 +9,7 @@ My personal developer portfolio website built with clean HTML, CSS, and vanilla 
 - **Selected Work** — Featured builds (`KachraBazar`, `HumanNeed`, `Bakwas`, `CivicConnect`) with case study modals, live demo links, and GitHub links.
 - **Skills & Certifications** — Accordion breakdown of frontend, backend/real-time, databases, testing, and verified certificates (HackerRank, IBM, Cisco, Saviynt).
 - **Experience & Milestones** — Campus Ambassador roles, education timeline, and hackathon participation.
+- **Certificates & Hackathons Carousel** — Horizontal side-swipe gallery of 40 verified Unstop certificates (Top 4%, Rank #154,896) across IITs, IIMs, Adobe, Tata & IBM with filters (`All`, `IITs & IIMs`, `Hackathons`, `Quizzes & Certs`), arrow controls, and direct verify links.
 - **Resume Viewer** — Embedded PDF preview with full-screen **View Resume** modal and one-click **Download PDF** button.
 - **Contact & Footer** — Direct LinkedIn connect button, one-click email copy, phone link, and social icon links.
 
