@@ -24,6 +24,7 @@
       <a href="#about" class="nav-link">About</a>
       <a href="#skills" class="nav-link">Skills</a>
       <a href="#experience" class="nav-link">Experience</a>
+      <a href="#resume" class="nav-link">Resume</a>
       <a href="#contact" class="nav-cta">Let's talk <span class="arrow">↗</span></a>
       <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false">Menu</button>
     </nav>
@@ -34,6 +35,7 @@
     <a href="#about">About</a>
     <a href="#skills">Skills</a>
     <a href="#experience">Experience</a>
+    <a href="#resume">Resume</a>
     <a href="#contact">Let's talk ↗</a>
   </div>
 
@@ -56,6 +58,7 @@
         </p>
         <div class="hero-actions hero-in">
           <a href="#work" class="btn-pill">Explore my work <span class="arrow">↓</span></a>
+          <a href="#resume" class="btn-ghost-pill">View Resume <span class="arrow">↗</span></a>
           <a href="#contact" class="btn-link">Start a conversation <span class="arrow">↗</span></a>
         </div>
       </div>
@@ -187,6 +190,55 @@
     </section>
 
     <!-- ================= 05 / RESUME ================= -->
+    <section id="resume" class="section">
+      <div class="container">
+        <div class="chapter-bar">
+          <span class="cb-left">05 / Resume</span>
+          <span>Updated · 1-Page PDF</span>
+        </div>
+
+        <div class="resume-layout reveal">
+          <div class="resume-copy">
+            <h2 class="display-h2"><em>Resume.</em></h2>
+            <p>
+              One-page summary covering my B.Tech CSE education at SIRTE Bhopal, Techkriti IIT Kanpur internship, four production full-stack projects, automated testing metrics, and verified skills.
+            </p>
+            <div class="resume-meta-rows">
+              <div class="about-meta-row">
+                <span>Format</span>
+                <strong>PDF · 1 Page · ATS-Friendly</strong>
+              </div>
+              <div class="about-meta-row">
+                <span>File</span>
+                <strong>Vishal_Dhakad_Resume.pdf</strong>
+              </div>
+            </div>
+            <div class="resume-actions">
+              <button type="button" class="btn-pill" id="open-resume-btn">View Resume <span class="arrow">↗</span></button>
+              <a href="assets/Vishal_Dhakad_Resume.pdf" download="Vishal_Dhakad_Resume.pdf" class="btn-ghost-pill">Download PDF <span class="arrow">↓</span></a>
+              <a href="assets/Vishal_Dhakad_Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn-link">Open in tab <span class="arrow">↗</span></a>
+            </div>
+          </div>
+
+          <div class="resume-preview-card" id="resume-preview-card" role="button" tabindex="0" aria-label="Open full-screen resume viewer">
+            <div class="resume-preview-bar">
+              <span>Vishal_Dhakad_Resume.pdf</span>
+              <span>Click to expand ↗</span>
+            </div>
+            <iframe
+              class="resume-iframe"
+              src="assets/Vishal_Dhakad_Resume.pdf#toolbar=0&navpanes=0&scrollbar=0&view=FitH"
+              title="Vishal Dhakad Resume PDF Preview"
+              loading="lazy"
+            ></iframe>
+            <div class="resume-preview-overlay" aria-hidden="true">
+              <span>View Full Resume ↗</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- ================= 06 / CONTACT ================= -->
     <section id="contact" class="contact-block">
       <div class="container reveal">
@@ -215,6 +267,7 @@
           <a href="https://github.com/vishaldhakad99" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
           <a href="https://www.linkedin.com/in/vishal-dhakad-b3293a301" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
           <a href="https://leetcode.com/u/vishaldhakad999/" target="_blank" rel="noopener noreferrer">LeetCode ↗</a>
+          <a href="assets/Vishal_Dhakad_Resume.pdf" target="_blank" rel="noopener noreferrer">Resume ↗</a>
           <a href="mailto:dhakadv894@gmail.com">Email ↗</a>
         </div>
       </div>
@@ -230,6 +283,28 @@
     <div class="modal-dialog">
       <button type="button" class="modal-close" id="modal-close" aria-label="Close">×</button>
       <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- FULL-SCREEN RESUME MODAL -->
+  <div class="modal-backdrop" id="resume-modal" role="dialog" aria-modal="true" aria-label="Vishal Dhakad Resume Viewer">
+    <div class="modal-dialog resume-modal-dialog">
+      <div class="resume-modal-head">
+        <div>
+          <span class="work-index">RESUME</span>
+          <strong class="resume-modal-title">Vishal_Dhakad_Resume.pdf</strong>
+        </div>
+        <div class="resume-modal-actions">
+          <a href="assets/Vishal_Dhakad_Resume.pdf" download="Vishal_Dhakad_Resume.pdf" class="btn-pill btn-compact">Download ↓</a>
+          <a href="assets/Vishal_Dhakad_Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn-link">New tab ↗</a>
+          <button type="button" class="modal-close" id="resume-modal-close" aria-label="Close resume viewer">×</button>
+        </div>
+      </div>
+      <iframe
+        class="resume-modal-iframe"
+        id="resume-modal-iframe"
+        title="Vishal Dhakad Resume Full View"
+      ></iframe>
     </div>
   </div>
 

@@ -318,8 +318,20 @@
     document.body.style.overflow = 'hidden';
   }
 
+  function openResumeModal() {
+    const modal = document.getElementById('resume-modal');
+    const iframe = document.getElementById('resume-modal-iframe');
+    if (!modal || !iframe) return;
+    if (!iframe.src) {
+      iframe.src = 'assets/Vishal_Dhakad_Resume.pdf#view=FitH';
+    }
+    modal.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+
   function closeAllModals() {
     document.getElementById('project-modal')?.classList.remove('open');
+    document.getElementById('resume-modal')?.classList.remove('open');
     document.body.style.overflow = '';
   }
 
@@ -357,9 +369,23 @@
 
   function bindControls() {
     document.getElementById('modal-close')?.addEventListener('click', closeAllModals);
+    document.getElementById('resume-modal-close')?.addEventListener('click', closeAllModals);
 
     document.getElementById('project-modal')?.addEventListener('click', (e) => {
       if (e.target.id === 'project-modal') closeAllModals();
+    });
+    document.getElementById('resume-modal')?.addEventListener('click', (e) => {
+      if (e.target.id === 'resume-modal') closeAllModals();
+    });
+
+    document.getElementById('open-resume-btn')?.addEventListener('click', openResumeModal);
+    const previewCard = document.getElementById('resume-preview-card');
+    previewCard?.addEventListener('click', openResumeModal);
+    previewCard?.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        openResumeModal();
+      }
     });
 
     document.addEventListener('keydown', (e) => {
