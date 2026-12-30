@@ -374,7 +374,38 @@ a:hover .arrow, button:hover .arrow {
   transition: text-shadow 0.4s var(--ease), transform 0.35s var(--ease);
 }
 
+.hero-name::after {
+  content: '';
+  position: absolute;
+  left: 8%;
+  right: 8%;
+  bottom: 0.02em;
+  height: 2px;
+  border-radius: 99px;
+  background: linear-gradient(90deg, transparent, var(--accent), transparent);
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 0.45s var(--ease);
+}
 
+.hero-name em {
+  color: var(--bone);
+  padding-left: 0.06em;
+  transition: color 0.35s var(--ease);
+}
+
+.hero-name:hover {
+  transform: translateY(-2px);
+  text-shadow: 0 0 36px rgba(242, 132, 82, 0.28);
+}
+
+.hero-name:hover em {
+  color: var(--accent);
+}
+
+.hero-name:hover::after {
+  transform: scaleX(1);
+}
 
 .hero-subtitle {
   font-size: clamp(1rem, 1.5vw, 1.14rem);
@@ -1108,8 +1139,36 @@ a:hover .arrow, button:hover .arrow {
   margin-bottom: 1.4rem;
 }
 
-.footer-links { display: flex; flex-wrap: wrap; gap: 0.9rem 1.5rem; font-size: 0.88rem; color: var(--ink-2); }
-.footer-links a:hover { color: var(--accent); }
+.footer-icons {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.f-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: var(--ink-2);
+  background: rgba(242, 239, 233, 0.04);
+  border: 1px solid var(--line);
+  transition: color 0.2s, border-color 0.2s, background 0.2s, transform 0.22s var(--ease);
+}
+
+.f-icon svg {
+  width: 18px;
+  height: 18px;
+}
+
+.f-icon:hover {
+  color: var(--accent);
+  border-color: rgba(242, 132, 82, 0.55);
+  background: rgba(242, 132, 82, 0.1);
+  transform: translateY(-2px);
+}
 
 .footer-bottom {
   display: flex;
