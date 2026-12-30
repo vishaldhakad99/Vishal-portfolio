@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vishal Dhakad — Full Stack Developer</title>
+  <meta name="description" content="Vishal Dhakad — Full Stack Developer building MERN systems, real-time WebRTC platforms, and geospatial web applications. B.Tech CSE '27, SIRTE Bhopal." />
+  <meta name="theme-color" content="#050505" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Subtle scroll progress hairline -->
+  <div class="scroll-line" id="scroll-line" aria-hidden="true"></div>
+
+  <!-- FLOATING GLASS NAVBAR -->
+  <header class="navbar" id="navbar">
+    <a href="#top" class="brand">Vishal Dhakad<span>.</span></a>
+    <nav class="nav-right" aria-label="Primary navigation">
+      <a href="#work" class="nav-link">Work</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <a href="#experience" class="nav-link">Experience</a>
+      <a href="#contact" class="nav-cta">Let's talk <span class="arrow">↗</span></a>
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false">Menu</button>
+    </nav>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" aria-label="Mobile menu">
+    <a href="#work">Work</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Let's talk ↗</a>
+  </div>
+
+  <main>
+    <!-- ================= HERO (Clean Editorial Typography) ================= -->
+    <section id="top" class="hero">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="hero-glow" aria-hidden="true"></div>
+
+      <div class="container hero-top-meta">
+        <span class="live-tag"><i class="live-dot"></i>FULL STACK DEVELOPER · MERN &amp; REAL-TIME</span>
+        <span>BHOPAL, INDIA · B.TECH CSE '27</span>
+      </div>
+
+      <div class="container hero-center">
+        <div class="hero-eyebrow hero-in">BUILDING RELIABLE SOFTWARE FROM SCHEMA TO SCREEN</div>
+        <h1 class="hero-name hero-in" id="hero-name">Vishal <em>Dhakad</em></h1>
+        <p class="hero-subtitle hero-in">
+          Full Stack Developer crafting scalable MERN applications, real-time WebRTC calling systems, and geospatial web products with clean architecture.
+        </p>
+        <div class="hero-actions hero-in">
+          <a href="#work" class="btn-pill">Explore my work <span class="arrow">↓</span></a>
+          <a href="#contact" class="btn-link">Start a conversation <span class="arrow">↗</span></a>
+        </div>
+      </div>
+
+      <div class="container hero-bottom-meta">
+        <span class="scroll-cue">SCROLL TO EXPLORE <i></i></span>
+        <span>OPEN TO SWE INTERNSHIPS &amp; COLLABORATION</span>
+        <a href="https://github.com/vishaldhakad99" target="_blank" rel="noopener noreferrer">GITHUB / VISHALDHAKAD99 ↗</a>
+      </div>
+    </section>
+
+    <!-- ================= PROOF STRIP ================= -->
+    <div class="proof-strip">
+      <div class="container">
+        <div class="proof-grid" id="proof-grid"></div>
+      </div>
+    </div>
+
+    <!-- ================= 01 / ABOUT (Crisp Framed Portrait) ================= -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="chapter-bar">
+          <span class="cb-left">01 / About</span>
+          <span>The Person Behind The Code</span>
+        </div>
+
+        <div class="about-grid about-grid--text reveal">
+          <div class="about-lead-col">
+            <h2 class="display-h2">Clean architecture is the <em>starting point.</em> Real impact is the goal.</h2>
+            <p class="about-intro-p">
+              I'm a B.Tech Computer Science student at SIRTE, Bhopal (2023–2027) focused on building dependable MERN applications, real-time Socket.IO &amp; WebRTC platforms, and geospatial Leaflet GIS tools backed by automated testing and OWASP-aware security.
+            </p>
+          </div>
+
+          <div class="about-meta-list">
+            <div class="about-meta-row">
+              <span>Education</span>
+              <strong>B.Tech CSE · SIRTE Bhopal (2023–2027)</strong>
+            </div>
+            <div class="about-meta-row">
+              <span>Leadership</span>
+              <strong>Techkriti IIT Kanpur · eDC IIT Delhi (LOR)</strong>
+            </div>
+            <div class="about-meta-row">
+              <span>Focus</span>
+              <strong>MERN · WebRTC · Leaflet GIS · Testing</strong>
+            </div>
+            <div class="about-meta-row">
+              <span>Problem Solving</span>
+              <a href="https://leetcode.com/u/vishaldhakad999/" target="_blank" rel="noopener noreferrer">56 solved on LeetCode (Java) ↗</a>
+            </div>
+            <div class="about-meta-row">
+              <span>Availability</span>
+              <strong>On-site · Hybrid · Remote</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 02 / SELECTED WORK ================= -->
+    <section id="work" class="section">
+      <div class="container">
+        <div class="chapter-bar">
+          <span class="cb-left">02 / Selected Work</span>
+          <span>Production Builds &amp; Case Studies</span>
+        </div>
+
+        <div class="work-featured reveal" id="work-featured"></div>
+        <div class="work-grid" id="work-grid"></div>
+
+        <div class="more-work reveal">
+          <div class="more-work-head">More Builds &amp; Repositories</div>
+          <div id="more-work-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 03 / SKILLS & CERTIFICATIONS ================= -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="chapter-bar">
+          <span class="cb-left">03 / How I Think &amp; Build</span>
+          <span>Stack &amp; Credentials</span>
+        </div>
+
+        <div class="skills-layout reveal">
+          <div>
+            <h2 class="display-h2">Simple code. <em>Serious</em> foundations.</h2>
+            <div class="process-list">
+              <div class="process-item">
+                <span>01</span>
+                <strong>Model the schema &amp; security boundaries</strong>
+              </div>
+              <div class="process-item">
+                <span>02</span>
+                <strong>Ship clean, responsive real-time interfaces</strong>
+              </div>
+              <div class="process-item">
+                <span>03</span>
+                <strong>Verify critical flows with automated tests</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion" id="skills-accordion"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 04 / EXPERIENCE & AWARDS ================= -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="chapter-bar">
+          <span class="cb-left">04 / Experience &amp; Milestones</span>
+          <span>Still Building</span>
+        </div>
+
+        <div class="exp-layout">
+          <div class="exp-intro reveal">
+            <h2 class="display-h2">Started with code. <em>Kept</em> shipping.</h2>
+            <p>
+              Campus leadership with IIT Kanpur and IIT Delhi, hackathons, verified certifications, and a growing portfolio of tested full-stack systems.
+            </p>
+          </div>
+          <div class="timeline" id="timeline"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 05 / RESUME ================= -->
+    <!-- ================= 06 / CONTACT ================= -->
+    <section id="contact" class="contact-block">
+      <div class="container reveal">
+        <div class="live-tag" style="font-family:var(--font-mono);font-size:0.68rem;letter-spacing:0.16em;text-transform:uppercase">
+          <i class="live-dot"></i>Open to internships &amp; full-stack collaborations
+        </div>
+        <h2 class="contact-heading">Something good starts with a <em>hello.</em></h2>
+
+        <div class="contact-cta-row">
+          <a href="mailto:dhakadv894@gmail.com" class="big-connect">Let's connect <span class="arrow">↗</span></a>
+          <div class="contact-sub-links">
+            <button type="button" data-copy-email>Copy dhakadv894@gmail.com</button>
+            <a href="tel:+918839290150">+91 88392 90150</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <a href="#top" class="brand">Vishal Dhakad<span>.</span></a>
+        <div class="footer-links">
+          <a href="https://github.com/vishaldhakad99" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/vishal-dhakad-b3293a301" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          <a href="https://leetcode.com/u/vishaldhakad999/" target="_blank" rel="noopener noreferrer">LeetCode ↗</a>
+          <a href="mailto:dhakadv894@gmail.com">Email ↗</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Vishal Dhakad</span>
+        <span>Bhopal, Madhya Pradesh, India</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- CASE STUDY MODAL -->
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-label="Project details">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close">×</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Zero heavy scroll/3D libraries — 100% native instant touchpad scrolling -->
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
