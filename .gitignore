@@ -1,0 +1,14 @@
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Logs & dependencies
+node_modules/
+*.log
+
+# Local unused image drafts
+assets/vishal.jpg
+assets/vishal-portrait.jpg
