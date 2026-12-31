@@ -323,7 +323,7 @@
     const iframe = document.getElementById('resume-modal-iframe');
     if (!modal || !iframe) return;
     if (!iframe.src) {
-      iframe.src = 'assets/Vishal_Dhakad_Resume.pdf#view=FitH';
+      iframe.src = 'assets/Vishal_Dhakad_Resume.pdf?v=2#view=FitH';
     }
     modal.classList.add('open');
     document.body.style.overflow = 'hidden';
