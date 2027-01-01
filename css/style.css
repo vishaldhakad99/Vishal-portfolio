@@ -10,7 +10,6 @@
   margin: 0;
   padding: 0;
 }
-
 :root {
   --bg: #050505;
   --bg-elev: #0b0b0a;
@@ -31,7 +30,6 @@
   --max-w: 1180px;
 }
 
-/* Native instant scrolling — zero touchpad delay */
 html {
   background: var(--bg);
   color: var(--ink);
@@ -84,20 +82,20 @@ em {
 ::-webkit-scrollbar-thumb { background: rgba(242, 239, 233, 0.22); border-radius: 99px; }
 ::-webkit-scrollbar-thumb:hover { background: rgba(242, 132, 82, 0.6); }
 
-/* Thin top scroll progress line */
 .scroll-line {
   position: fixed;
   top: 0;
   left: 0;
+   
   height: 2px;
+   
   width: 0%;
   background: var(--accent);
+   
   z-index: 600;
   pointer-events: none;
   will-change: width;
 }
-
-/* ---------------- LAYOUT ---------------- */
 .container {
   width: 100%;
   max-width: var(--max-w);
